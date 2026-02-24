@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./output.css">
+    <title>Hisob kitob</title>
+</head>
+
+<body>
+    <div class="flex justify-evenly">
+
+        <!-- CARD -->
+        <div class="bg-white/90 backdrop-blur-xl shadow-2xl rounded-3xl p-8 w-[380px]  ">
+
+
+            <h1 class="text-3xl font-bold text-center mb-6 text-gray-800">
+                Hisob kitob
+            </h1>
+
+
+            <input id="daromat" type="number" placeholder="Summani kiriting..."
+                class="w-full border-2 border-gray-200 focus:border-indigo-500 outline-none rounded-xl p-4 text-lg transition mb-4">
+
+
+            <textarea id="description" placeholder="Izoh yozing..."
+                class="w-full border-2 border-gray-200 focus:border-indigo-500 outline-none rounded-xl p-4 h-28 resize-none transition mb-6"></textarea>
+
+
+            <div class="flex items-center justify-between mb-6">
+
+                <span class="text-gray-600 font-semibold">Holat</span>
+
+                <div class="flex items-center gap-4">
+
+
+                    <label class="relative inline-flex items-center cursor-pointer">
+                        <input id="chexboxs" type="checkbox" class="sr-only peer">
+
+                        <div class="w-14 h-8 bg-gray-300 rounded-full
+                peer peer-checked:bg-red-500
+                after:content-[''] after:absolute after:top-1 after:left-1
+                after:bg-white after:border after:rounded-full after:h-6 after:w-6
+                after:transition-all
+                peer-checked:after:translate-x-6"></div>
+                    </label>
+
+                    <!-- TEXT -->
+                    <p id="typetext" class="text-xl font-bold text-green-600 transition">
+                        Kirim
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Button -->
+            <button onclick="chizish()"
+                class="w-full bg-indigo-600 hover:bg-indigo-700 active:scale-95 text-white font-semibold py-4 rounded-xl text-lg transition shadow-lg">
+                Saqlash
+            </button>
+
+        </div>
+        <!-- tablee -->
+        <div>
+            <table class="w-100 text-center border-2">
+
+                <thead class="bg-gray-300 text-gray-700 text-lg">
+                    <tr>
+                        <th class="p-4">№</th>
+                        <th class="p-4">Daromat</th>
+                        <th class="p-4">Xarajat</th>
+                        <th class="p-4">Izoh</th>
+                        <th class="p-4">Umumiy summa</th>
+
+
+                    </tr>
+                </thead>
+
+                <tbody id="tableBody" class="text-gray-800 text-lg">
+
+
+                  
+
+                </tbody>
+
+            </table>
+        </div>
+
+    </div>
+
+    <script src="./app.js"></script>
+
+</body>
+
+</html>
